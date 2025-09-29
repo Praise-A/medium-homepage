@@ -1,16 +1,35 @@
-# React + Vite
+# Medium Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A replica of Medium's interface built with React and Styled Components.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+[View Live Demo](https://medium-homepage.vercel.app/)
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+- Fully responsive design (desktop, tablet, mobile)
+- Modern React with Styled Components
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Styled Components
+- Vite
+- JavaScript ES6+
+
+## 🚀 Getting Started
+
+```bash
+# Clone the repository
+git clone https://github.com/Praise-A/medium-homepage.git
+cd medium-homepage
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) in your browser.

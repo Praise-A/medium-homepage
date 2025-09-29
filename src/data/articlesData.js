@@ -3,7 +3,7 @@ export const articlesData = [
     id: 1,
     author: {
       name: "Benben",
-      avatar: "src/assets/language-lab.jpg",
+      avatar: "/assets/language-lab.jpg",
       publication: "Language Lab",
       verified: false,
     },
@@ -13,7 +13,7 @@ export const articlesData = [
     readTime: "5d ago",
     claps: "1.2K",
     comments: "45",
-    image: "src/assets/knowledge-languages.webp",
+    image: "/assets/knowledge-languages.webp",
     hasClapped: false,
     hasBookmarked: false,
     category: "ll",
@@ -22,7 +22,7 @@ export const articlesData = [
     id: 2,
     author: {
       name: "Attila Vágó",
-      avatar: "src/assets/level-up-coding.jpg",
+      avatar: "/assets/level-up-coding.jpg",
       publication: "Level Up Coding",
       verified: true,
     },
@@ -32,7 +32,7 @@ export const articlesData = [
     readTime: "4d ago",
     claps: "700",
     comments: "16",
-    image: "src/assets/dream-driven-dev.webp",
+    image: "/assets/dream-driven-dev.webp",
     hasClapped: true,
     hasBookmarked: false,
     category: "luc",
@@ -41,7 +41,7 @@ export const articlesData = [
     id: 3,
     author: {
       name: "iswarya writes",
-      avatar: "src/assets/predict.png",
+      avatar: "/assets/predict.png",
       publication: "Predict",
       verified: false,
     },
@@ -52,7 +52,7 @@ export const articlesData = [
     readTime: "Jul 30",
     claps: "3.7K",
     comments: "165",
-    image: "src/assets/future-proof-careers.webp",
+    image: "/assets/future-proof-careers.webp",
     hasClapped: false,
     hasBookmarked: false,
     category: "p",
@@ -61,7 +61,7 @@ export const articlesData = [
     id: 4,
     author: {
       name: "Clean Compiler",
-      avatar: "src/assets/clean-compiler.jpg",
+      avatar: "/assets/clean-compiler.jpg",
       publication: null,
       verified: false,
     },
@@ -71,7 +71,7 @@ export const articlesData = [
     readTime: "3d ago",
     claps: "52",
     comments: "5",
-    image: "src/assets/java-collection-tricks.webp",
+    image: "/assets/java-collection-tricks.webp",
     hasClapped: false,
     hasBookmarked: false,
     category: "cc",
@@ -80,7 +80,7 @@ export const articlesData = [
     id: 5,
     author: {
       name: "Jim the AI Whisperer",
-      avatar: "src/assets/the-generator.png",
+      avatar: "/assets/the-generator.png",
       publication: "The Generator",
       verified: false,
     },
@@ -91,7 +91,7 @@ export const articlesData = [
     readTime: "3d ago",
     claps: "2K",
     comments: "36",
-    image: "src/assets/insane-ai.jpg",
+    image: "/assets/insane-ai.jpg",
     hasClapped: false,
     hasBookmarked: false,
     category: "tg",
@@ -103,7 +103,7 @@ export const staffPicksData = [
     id: 6,
     author: {
       name: "Zulie @ Medium",
-      avatar: "src/assets/medium-handbook.jpg",
+      avatar: "/assets/medium-handbook.jpg",
       publication: "The Medium Handbook",
     },
     title:
@@ -114,7 +114,7 @@ export const staffPicksData = [
     id: 7,
     author: {
       name: "Jud Brewer MD PhD",
-      avatar: "src/assets/jud-brewer.jpg",
+      avatar: "/assets/jud-brewer.jpg",
     },
     title:
       'From "I Have To" to "I Get To": How One Word Change Rewires Your Brain',
@@ -125,7 +125,7 @@ export const staffPicksData = [
     id: 8,
     author: {
       name: "Linh Nguyen",
-      avatar: "src/assets/linh-nguyen.jpg",
+      avatar: "/assets/linh-nguyen.jpg",
     },
     title: "Golden Design Lessons from Tokyo Metro",
     readTime: "Sep 3",
@@ -147,18 +147,18 @@ export const whoToFollowData = [
     id: 1,
     name: "Dr. Derek Austin 🥳",
     description: "AI Context Engineer. I teach LLMs to think. Full...",
-    avatar: "src/assets/derek-austin.jpg",
+    avatar: "/assets/derek-austin.jpg",
   },
   {
     id: 2,
     name: "ITNEXT",
     description: "ITNEXT is a platform for IT developers & software...",
-    avatar: "src/assets/itnext.png",
+    avatar: "/assets/itnext.png",
   },
   {
     id: 3,
     name: "Oliver Foster",
     description: "Primarily proficient in the Java programming...",
-    avatar: "src/assets/oliver-foster.jpg",
+    avatar: "/assets/oliver-foster.jpg",
   },
 ];
